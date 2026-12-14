@@ -1,0 +1,6 @@
+{
+  "name": "Kovak Pascal 3GB Workbench",
+  "description": "GTX 1060 3GB VRAM optimization and Pascal mesh-shader emulation port studio for Project Kovak.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
